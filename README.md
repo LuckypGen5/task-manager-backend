@@ -1,3 +1,13 @@
+## Screenshots
+
+### Register
+![Register](./screenshots/Registration%20page.png)
+
+### Login
+![Login](./screenshots/Login%20page.png)
+
+### Dashboard
+![Dashboard](./screenshots/Dashboard%20with%20task.png)
 # Backend Developer (Intern) Assignment - MySQL Version
 
 This project is a simple full-stack task management application built for a Backend Developer Intern assignment.
